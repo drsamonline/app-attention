@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-attention — Run a focus session, log every interruption in one tap, and see where the drift actually happens — by hour and by label." width="100%">
+  <img src="assets/readme/card.svg" alt="app-attention — Forge app — offline, single-file, no account, no telemetry." width="100%">
 </p>
 <!-- visual:end -->
 
