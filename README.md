@@ -1,5 +1,11 @@
 # Attention
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-attention — Run a focus session, log every interruption in one tap, and see where the drift actually happens — by hour and by label." width="100%">
+</p>
+<!-- visual:end -->
+
 Run a focus session, log every interruption in **one tap**, and see where the drift actually happens —
 by hour of the day, which is the thing you cannot see from inside a single session.
 
