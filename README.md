@@ -73,6 +73,12 @@ node tests/ui-tests.js        # the page in jsdom — 21 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+84 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026. Five failed cleanly: a clock that pauses (2 failures), the worst
 hour chosen as the latest instead of the most (3), an untitled session allowed (4), a zero-elapsed
 interruption counted (3), an unreadable ledger starting empty (6). The sixth — an export that drops the
